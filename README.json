@@ -18,7 +18,7 @@
             "open_issues": 28,
             "owner": "get-alex",
             "repo": "alex",
-            "stars": 5111,
+            "stars": 5110,
             "topics": [
               "alex",
               "hacktoberfest2018",
@@ -93,7 +93,7 @@
             "open_issues": 113,
             "owner": "http-party",
             "repo": "http-server",
-            "stars": 14245,
+            "stars": 14244,
             "topics": [
               "command-line",
               "hacktoberfest",
@@ -323,11 +323,11 @@
             "id": 45247496,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T14:06:44Z",
-            "open_issues": 144,
+            "last_commit": "2026-11-29T12:38:05Z",
+            "open_issues": 142,
             "owner": "snyk",
             "repo": "cli",
-            "stars": 5720,
+            "stars": 5719,
             "topics": [
               "monitor",
               "security",
@@ -477,7 +477,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:47:16.446Z",
+    "last_updated": "2026-11-29T23:07:24.926Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌟 packages and resources that work really well with https://github.com/zkat/npx 🕶",
