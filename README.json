@@ -90,10 +90,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-04-15T11:09:09Z",
-            "open_issues": 113,
+            "open_issues": 114,
             "owner": "http-party",
             "repo": "http-server",
-            "stars": 14245,
+            "stars": 14246,
             "topics": [
               "command-line",
               "hacktoberfest",
@@ -323,11 +323,11 @@
             "id": 45247496,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T03:28:03Z",
-            "open_issues": 139,
+            "last_commit": "2026-12-02T13:44:06Z",
+            "open_issues": 142,
             "owner": "snyk",
             "repo": "cli",
-            "stars": 5721,
+            "stars": 5722,
             "topics": [
               "monitor",
               "security",
@@ -350,7 +350,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-10-22T11:29:28Z",
-            "open_issues": 38,
+            "open_issues": 39,
             "owner": "keithamus",
             "repo": "sort-package-json",
             "stars": 918,
@@ -477,7 +477,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:42:40.444Z",
+    "last_updated": "2026-12-02T14:26:07.343Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌟 packages and resources that work really well with https://github.com/zkat/npx 🕶",
